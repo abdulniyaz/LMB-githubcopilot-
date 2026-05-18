@@ -6,6 +6,7 @@ A professional Django REST Framework-based Library Management System with a beau
 ---
 
 ## 🌐 What is an API?
+<img width="1681" height="953" alt="rest_api_works" src="https://github.com/user-attachments/assets/8db0ad8d-d23f-4558-9f08-70c21e429cab" />
 
 ### Definition
 An **API (Application Programming Interface)** is a set of rules and protocols that allows different software applications to communicate with each other. It defines the methods and data formats that applications can use to request and exchange information.
